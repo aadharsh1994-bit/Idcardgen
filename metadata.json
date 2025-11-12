@@ -1,0 +1,7 @@
+{
+  "name": "ID Card Generator",
+  "description": "A simple web application to create a personal ID card by entering your name, driving license number, and uploading or taking a photo. You can then preview, print, or download the generated ID card as a PDF.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
